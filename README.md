@@ -290,7 +290,6 @@ By day I'm building firmware, chasing signal integrity, and reasoning through ci
 <p align="center">
   <a href="mailto:mosthistory139@gmail.com"><img src="https://img.shields.io/badge/Email-0a0a0f?style=for-the-badge&logo=gmail&logoColor=38BDF8" /></a>
 </p>
--->
 
 <p align="center"><sub>Open to internships & junior roles — telecom security · OT/ICS · embedded — Egypt / Europe, relocation-ready</sub></p>
 
