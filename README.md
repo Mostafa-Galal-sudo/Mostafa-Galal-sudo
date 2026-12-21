@@ -282,15 +282,13 @@ By day I'm building firmware, chasing signal integrity, and reasoning through ci
   <a href="https://github.com/Mostafa-Galal-sudo"><img src="https://img.shields.io/badge/GitHub-0a0a0f?style=for-the-badge&logo=github&logoColor=E0E7FF" /></a>
 </p>
 
-<!-- Uncomment once cybernetic-canvas is public (it currently 404s):
-<p align="center">
-  <a href="https://github.com/Mostafa-Galal-sudo/cybernetic-canvas"><img src="https://img.shields.io/badge/Portfolio-0a0a0f?style=for-the-badge&logo=react&logoColor=818CF8" /></a>
-</p>
--->
 
-<!-- Uncomment and add your real email — recruiters need a one-click contact:
 <p align="center">
-  <a href="mailto:YOUR_EMAIL@example.com"><img src="https://img.shields.io/badge/Email-0a0a0f?style=for-the-badge&logo=gmail&logoColor=38BDF8" /></a>
+  <a href="[https://github.com/Mostafa-Galal-sudo/cybernetic-canvas](https://cybernetic-canvas-main.mosthistory139.workers.dev/)"><img src="https://img.shields.io/badge/Portfolio-0a0a0f?style=for-the-badge&logo=react&logoColor=818CF8" /></a>
+</p>
+
+<p align="center">
+  <a href="mailto:mosthistory139@gmail.com"><img src="https://img.shields.io/badge/Email-0a0a0f?style=for-the-badge&logo=gmail&logoColor=38BDF8" /></a>
 </p>
 -->
 
